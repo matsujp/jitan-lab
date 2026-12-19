@@ -275,5 +275,15 @@
   "title": "ひとり事業の事務台帳｜請求・入金・経費・月次集計を1つのExcelで（Googleスプレッドシート対応）",
   "desc": "請求・入金・経費・月次集計を1つのExcelで管理できる、ひとり事業向けの事務台帳テンプレート。",
   "posted_uri": null
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "morning",
+  "text": "自宅で仕事をしているなら、家賃や電気代の一部は「家事按分」で経費にできます。\n\n例：家賃が月8万円（年96万円）、40㎡のうち10㎡を仕事部屋に使うなら、10÷40＝25%。96万円×25%＝24万円を地代家賃にします。\n\n割合は面積や時間など説明できる根拠で決め、メモを残すのがコツ。計算は無料ツールでどうぞ。\n#個人事業主 #確定申告\nhttps://matsujp.github.io/jimu-toolbox/tools/kaji-anbun/",
+  "link": "https://matsujp.github.io/jimu-toolbox/tools/kaji-anbun/",
+  "title": "家事按分の計算ツール（家賃・電気代・スマホ代／割合の決め方と計算例）",
+  "desc": "家賃・電気代・通信費などの支払額と仕事の割合から、経費にできる金額を計算。面積・時間・日数から割合を出す計算機つき。",
+  "posted_uri": "at://did:plc:witdi536vfue7owcojxdpalo/app.bsky.feed.post/3n52lhoxbpc2b",
+  "posted_at": "2026-12-20T07:43:43+09:00"
  }
 ]

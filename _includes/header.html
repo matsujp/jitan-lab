@@ -9,6 +9,9 @@
       <label for="nav-trigger" class="menu-button" aria-label="メニュー"><span></span><span></span><span></span></label>
       <div class="trigger">
         <a class="page-link" href="{{ '/posts/' | relative_url }}">記事一覧</a>
+        {%- if site.jimu_toolbox.live %}
+        <a class="page-link" href="{{ site.jimu_toolbox.url }}" data-goatcounter-click="to-tools-nav">無料ツール</a>
+        {%- endif %}
         <a class="page-link" href="{{ '/about/' | relative_url }}">このサイトについて</a>
         <a class="page-link nav-cta" href="{{ '/products/' | relative_url }}">プロンプト集</a>
       </div>
