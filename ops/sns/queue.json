@@ -286,5 +286,15 @@
   "desc": "家賃・電気代・通信費などの支払額と仕事の割合から、経費にできる金額を計算。面積・時間・日数から割合を出す計算機つき。",
   "posted_uri": "at://did:plc:witdi536vfue7owcojxdpalo/app.bsky.feed.post/3n52lhoxbpc2b",
   "posted_at": "2026-12-20T07:43:43+09:00"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "morning",
+  "text": "年末の「5営業日以内に返事します」、期限はいつ？\n\n・今日12/21(月)から → 12/28(月)\n・12/25(金)から → 1/7(木)（12/29〜1/3を休みとした場合）\n\n年末年始をはさむと、思ったより先になります。休業日を入れて数えられる無料ツールです。\n#個人事業主 #時短\nhttps://matsujp.github.io/jimu-toolbox/tools/business-days/",
+  "link": "https://matsujp.github.io/jimu-toolbox/tools/business-days/",
+  "title": "営業日の計算（◯営業日後・営業日数）｜時短ラボの無料ツール",
+  "desc": "土日・祝日・年末年始・独自の休業日を除いて、◯営業日後の日付と期間の営業日数を計算します。",
+  "posted_uri": "at://did:plc:witdi536vfue7owcojxdpalo/app.bsky.feed.post/3n5543nq5mp2a",
+  "posted_at": "2026-12-21T07:46:32+09:00"
  }
 ]
