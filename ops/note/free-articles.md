@@ -105,7 +105,7 @@ https://matsujp.github.io/jitan-lab/2026/12/14/claude-shigoto-tsukaikata/
 https://matsujp.github.io/jitan-lab/2026/12/15/ai-gijiroku-youyaku-prompt/
 ```
 
-## 7. 手取りで決めた報酬、請求額はいくら？源泉徴収の逆算を電卓なしで｜状態：未投稿（12/21以降）
+## 7. 手取りで決めた報酬、請求額はいくら？源泉徴収の逆算を電卓なしで｜状態：投稿済(2026-12-21・https://note.com/jitanlab/n/n837228973ea4)
 
 つなげる先：https://matsujp.github.io/jimu-toolbox/tools/withholding/ ／ 事務台帳（note）
 ハッシュタグ：#フリーランス #個人事業主 #源泉徴収
