@@ -69,10 +69,16 @@ def bluesky():
 
 
 def note():
-    d = get(f"https://note.com/api/v2/creators/{NOTE_ID}/contents?kind=note&page=1")
+    # 1ページ6件まで。isLastPage が true になるまで読む（12/21 まで1ページ目だけで事務台帳が抜けていた）
+    contents = []
+    for page in range(1, 11):
+        d = get(f"https://note.com/api/v2/creators/{NOTE_ID}/contents?kind=note&page={page}")["data"]
+        contents += d["contents"]
+        if d.get("isLastPage", True) or not d["contents"]:
+            break
     items = [{"title": c.get("name"), "url": c.get("noteUrl"), "price": c.get("price") or 0,
               "likes": c.get("likeCount", 0), "published": (c.get("publishAt") or "")[:10]}
-             for c in d["data"]["contents"]]
+             for c in contents]
     return {"articles": items, "paid_articles": sum(1 for i in items if i["price"]),
             "likes_total": sum(i["likes"] for i in items),
             "sales": None, "sales_note": "note の売上はログインが必要。けいさんの週次報告か売上管理画面の値を手で入れる"}
