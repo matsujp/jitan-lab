@@ -46,7 +46,7 @@
 
 ## 夜タスク（毎日 19:40 JST）
 1. clone し、`python3 scripts/bsky.py post-due evening`。キューが空なら、`ops/sns/candidates.md` の「B. 単体で役立つ小技」から未使用のものを1つ queue.json に移して投稿（使ったら状態を「使用済(日付)」に）。候補もなければ既存記事から小技を選ぶ。
-2. `python3 scripts/bsky.py stats 100 > ops/metrics/bsky-<今日>.json` と `python3 scripts/metrics.py snapshot --jimu ../jimu-toolbox`（PV・購入ボタンのクリック・note・記事数を ops/metrics/daily-<今日>.json に。取れない値は null のまま）。実行ログの数値欄はこのファイルの値を使う。
+2. `python3 scripts/bsky.py stats 100 > ops/metrics/bsky-<今日>.json` と `python3 scripts/metrics.py snapshot --jimu ../jimu-toolbox`（PV・購入ボタンのクリック・note・記事数を ops/metrics/daily-<今日>.json に。取れない値は null のまま。GoatCounter などの取得はスクリプト内で最大3回まで自動で再試行する。それでも errors に残ったらログに1行書く）。実行ログの数値欄はこのファイルの値を使う。
 3. `ops/sns/queue.json` と metrics を、セッションで指定された作業ブランチ（指定がなければ `metrics/<今日>`）でPR→マージ。
 4. 実行ログを Drive に作成（フォロワー数・直近投稿の反応の合計を数値欄に）。
 
@@ -107,3 +107,4 @@
 - 2026-12-18: 5つの担当（リサーチ・note執筆・SNS投稿・動画生成・分析）に分担（「担当の分担」の節、ops/agents/）。手引きの正本は Notion（分類：共通）、写しは ops/agents/playbooks/。毎週月曜12:00の改善会議で各担当が手引きを書き直す。承認の範囲は変えていない。
 - 2026-12-19: 12/21（月）夜の商品告知（事務台帳・note）を朝の運用で先に予約した（週次レビューでは追加しない）。トップページの新着記事の下に無料ツール・事務台帳の案内（sister-cta ref="home"）。無料ツールの源泉徴収ツールは `?dir=rev&amount=100000&tax=none` で逆算モードを直接開ける。
 - 2026-12-21: 週次レビュー（初回）。7日の流入はサイト4PV・note 36PVで、人が来ているのは note。次週の施策 X6（note 無料記事を週2本）・X7（Bluesky 朝は答え＋ツールURLの型）・X8（URL検査とフィード送信）を追加。トップのボタンに hero-* のクリック計測、ヒーローの「毎日更新」を実態に合わせて修正。
+- 2026-12-21: 初回の改善会議。手引き5つを v2 に（答え＋条件入りURLの型、ネタ表の毎回補充、note の題名の型と公開後の数字の記録、動画は開始週・飛んだ回も週1本、計測の再試行）。`scripts/metrics.py` の取得に再試行（404・429・5xx・通信エラーで最大3回）。時短ラボの数字つきの学びは ops/agents/README.md の「改善会議の記録」。

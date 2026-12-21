@@ -14,7 +14,7 @@
 | リサーチ | playbooks/research.md | 朝の最初（5〜10分） | `ops/agents/research/topics.md`（ネタ表）、docs/seo-plan.md | ネタ表から作った記事・投稿の反応 |
 | note執筆（ブログ記事も） | playbooks/writer.md | 朝 | `_posts/`、`ops/note/free-articles.md`、`ops/note/listings.md` | note のPV・スキ、購入ボタンのクリック |
 | SNS投稿 | playbooks/sns.md | 朝（キュー）・夜（投稿と計測） | `ops/sns/queue.json`、`ops/sns/candidates.md`、`scripts/bsky.py` | Bluesky のフォロワー・反応、Bluesky からの流入 |
-| 動画生成 | playbooks/video.md | 夜（週1本。水曜の夜を目安） | 台本・絵コンテは `ops/agents/video/`、MP4 は Drive（02_運用の「動画試作」フォルダ。無ければ作る） | 試作の本数（公開先が決まるまで） |
+| 動画生成 | playbooks/video.md | 夜（週1本。水曜の夜を目安。飛んだら翌夜） | 台本・絵コンテは `ops/agents/video/`、MP4 は Drive（02_運用の「動画試作」フォルダ。無ければ作る） | 試作の本数（公開先が決まるまで） |
 | 分析 | playbooks/analyst.md | 夜（数字）・月曜12時（改善会議） | `ops/metrics/`、`ops/growth/experiments.md`、`ops/growth/sales.md`、`scripts/metrics.py` | 流入元別PV → クリック → 売上 |
 
 ## 承認の範囲（変えない）
@@ -31,3 +31,13 @@
 3. Notion の手引きを `ops/agents/playbooks/` に写し、RUNBOOK と一緒に PR → マージ。
 4. Notion「時短ラボ：5つの担当AIの構成」に、その週の改善の要点を3行で追記。
 5. けいさんへの報告は3行＋承認が要るものだけ。
+
+## 改善会議の記録（時短ラボだけの学び。数字つき）
+
+### 2026-12-21（初回。担当は 12/18 から4日分）
+- 数字（12/14〜20）：サイト 4PV（Google 2・直接 2、Bluesky 0）、note 36PV（インプレッション354）、購入ボタンのクリック0、売上0円。Bluesky フォロワー 1→3（12/13→12/20）、直近20投稿の反応2。
+- リサーチ：ネタ表は 12/19 に初記入、12/21 朝は「記事を作らない期間」で更新なし → 毎回1件以上・未使用Aを2件以上（手引き v2 手順5）。
+- note執筆：PVは事務台帳12・はじめまして8・プロンプト50 7・月謝台帳6・年末年始の日付3。12/17 の無料記事「見積・請求の事務、AIに任せていいこと・だめなこと」は翌日 PV0（インプレッション10）。12/21 の無料記事7（源泉徴収の逆算）は題名に作業と答えの型。12/24ごろの8本目も同じ型で、公開2〜3日後に free-articles.md の状態欄へ PV を書く。
+- SNS：反応がついたのは源泉徴収の逆算（答えの金額入り、12/19朝）といいね1件のみ（他に12/12のメール返信）。告知型（ツール集の公開、プロンプト一覧）は0。
+- 動画：試作0本。初回は 12/23（水）夜。題材は営業日の計算（`/jimu-toolbox/tools/business-days/?start=2026-12-25&n=5` を開いて撮る）。MP4 は Drive 02_運用 の「動画試作」フォルダ（無ければ作る）。
+- 分析：GoatCounter の取得が 12/16〜20 の毎晩、初回 404／null → `scripts/metrics.py` の取得に再試行（最大3回）を入れた。note の売上はログインが要り、取れない夜は前回値ではなく null のまま書く。
