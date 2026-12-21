@@ -21,13 +21,25 @@ NOTE_ID = "jitanlab"
 GC_SITE = "https://jitanlab.goatcounter.com"
 
 
-def get(url, headers=None, auth=None):
+def get(url, headers=None, auth=None, tries=3):
+    """GET して JSON を返す。GoatCounter は毎晩の初回だけ 404 などで失敗しやすい（12/16〜20）ので、
+    404・429・5xx・通信エラーは数秒あけて最大 tries 回まで試す（12/21 改善会議）。"""
+    import time
     req = urllib.request.Request(url, headers={"User-Agent": "jitan-lab-metrics", **(headers or {})})
     if auth:
         import base64
         req.add_header("Authorization", "Basic " + base64.b64encode(auth.encode()).decode())
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.load(r)
+    for i in range(tries):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if i == tries - 1 or not (e.code in (404, 429) or e.code >= 500):
+                raise
+        except urllib.error.URLError:
+            if i == tries - 1:
+                raise
+        time.sleep(5 * (i + 1))
 
 
 def front_date(path):
