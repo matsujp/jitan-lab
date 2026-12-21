@@ -43,6 +43,18 @@ layout: default
   {%- endfor -%}
 </section>
 
+{%- comment -%}無料ツールの入口。スマホでは新着記事より下の案内まで遠いため、上に置く。「題名|答えや条件|ツールのパス（URLの条件つき）|計測名」{%- endcomment -%}
+{%- if site.jimu_toolbox.live -%}
+{%- assign tool_list = "5営業日後は？|土日祝・年末年始を除いて計算|tools/business-days/?n=5|business-days;入金日はいつ？|締め日・支払日で計算|tools/due-date/|due-date;手取りから請求額|手取り10万円なら111,370円|tools/withholding/?dir=rev&amount=100000&tax=none|withholding;家賃を経費に|家事按分の割合と金額|tools/kaji-anbun/|kaji-anbun" | split: ";" %}
+<h2 class="section-title">すぐ使える無料ツール</h2>
+<section class="topics" aria-label="すぐ使える無料ツール">
+  {%- for t in tool_list -%}
+  {%- assign f = t | split: "|" -%}
+  <a class="topic" href="{{ site.jimu_toolbox.url }}{{ f[2] | escape }}" data-goatcounter-click="to-tools-{{ f[3] }}-home"><strong>{{ f[0] }}</strong><span>{{ f[1] }}</span></a>
+  {%- endfor -%}
+</section>
+{%- endif %}
+
 {{ content }}
 
 <section id="latest" class="latest">

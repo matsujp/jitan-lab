@@ -8,3 +8,6 @@
 | 2026-12-19 | 確定申告 準備 12月／個人事業主 年末 やること | 年内に何をそろえておけば申告が楽か分からない | note：事務台帳（完全版）、無料の請求台帳 | https://www.nta.go.jp/taxes/shiraberu/shinkoku/tokushu/index.htm | A | 12/26夜の投稿で使用予定。note無料記事の次の候補 |
 | 2026-12-19 | 年内 最終 請求書 いつまで／仕事納め 入金 | 年末年始の休みで入金・支払期日がずれる | 無料ツール：支払期日・営業日の計算 | https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html | B | 12/18夜・12/24夜の投稿で一部使用 |
 | 2026-12-20 | 家事按分 割合 決め方／自宅 家賃 経費 何割 | 自宅兼事務所の家賃・電気代をどれだけ経費にしてよいか分からない | 無料ツール：家事按分の計算 https://matsujp.github.io/jimu-toolbox/tools/kaji-anbun/ | https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2210.htm | A | 使用済（12/20・SNS朝）。note無料記事の候補 |
+| 2026-12-22 | 20日締め 翌月10日払い いつ／締め日 過ぎた 入金 | 締め日の後に納品すると入金がいつになるか分からない。答え：12/22納品なら2/10（水） | 無料ツール：支払期日の計算 https://matsujp.github.io/jimu-toolbox/tools/due-date/?date=2026-12-22&close=20&month=1&pay=10&hol=prev | https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html | A | 使用済（12/22・SNS朝、ツール・解説の改善） |
+| 2026-12-22 | 源泉所得税 納期の特例 1月20日 | 7〜12月分の納付期限と、外注のデザイン料などが対象外になる点を忘れやすい。答え：1/20（水）まで | 無料ツール：源泉徴収税の計算 | https://www.nta.go.jp/taxes/shiraberu/taxanswer/gensen/2505.htm | A | 未使用（candidates.md G6。1/8〜1/18） |
+| 2026-12-22 | 支払調書 提出期限 令和9年／2027年 | 1/31が日曜で期限がずれる。答え：2/1（月） | 解説：支払調書とは https://matsujp.github.io/jimu-toolbox/guides/shiharai-chosho/ 、事務台帳 | https://www.nta.go.jp/publication/pamph/hotei/tebikihtml/1-1.htm | A | 未使用（candidates.md G7。1/21〜1/29） |
