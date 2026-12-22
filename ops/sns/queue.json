@@ -93,7 +93,8 @@
   "link": "https://matsujp.github.io/jitan-lab/2026/12/12/chatgpt-email-reply-prompts/",
   "title": "ChatGPTでメール返信を時短するプロンプト3選：返信・お断り・催促をコピペで",
   "desc": "ChatGPTでビジネスメールの返信を作るプロンプトを3つ紹介。受信メールへの返信、角を立てないお断り、入金・返信の催促を、[ ]を書き換えるだけで下書きできます。Claude・Geminiでも使えます。",
-  "posted_uri": null
+  "posted_uri": "at://did:plc:witdi536vfue7owcojxdpalo/app.bsky.feed.post/3n5aybikpsy2g",
+  "posted_at": "2026-12-22T20:48:52+09:00"
  },
  {
   "date": "2026-12-24",
@@ -235,7 +236,7 @@
   "date": "2026-12-28",
   "slot": "evening",
   "text": "年末の集金で紙の領収書を出すとき、収入印紙が要るのは受取金額5万円以上から。\n\n消費税を分けて書いていれば、税抜の金額で判定できます。税込54,000円（税抜49,091円＋消費税4,909円）と書けば印紙は不要。\n\nPDFやメールで送る領収書には印紙は要りません。金額を入れると印紙の要否と金額が分かる無料ツールです。\n※詳しくは国税庁の公式情報で確認\n#個人事業主 #事務",
-  "link": "https://matsujp.github.io/jimu-toolbox/tools/stamp-duty/",
+  "link": "https://matsujp.github.io/jimu-toolbox/tools/stamp-duty/?amount=54000&tax=sep",
   "title": "領収書の収入印紙いくら？判定ツール（5万円以上・税抜判定・PDF対応）",
   "desc": "領収書の収入印紙（印紙税）の金額を判定する無料ツール。5万円以上で200円から、消費税額を分けて書けば税抜金額で判定、PDFやメールで送る領収書・クレジットカード払いは不要。"
  },
