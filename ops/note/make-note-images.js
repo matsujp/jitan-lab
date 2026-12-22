@@ -42,6 +42,14 @@ em{font-style:normal;color:#fbbf24}
 
 const logo = s => LOGO.replace('<svg', `<svg width="${s}" height="${s}"`);
 
+const freeCard = (lead, answer, sub) => [1280, 670, `<div class="bg" style="width:1280px;height:670px;padding:42px">
+    <div class="card" style="height:100%;padding:56px 64px 44px;display:flex;flex-direction:column">
+      <div style="font-weight:700;font-size:46px;line-height:1.5;color:#1f2937">${lead}</div>
+      <div style="font-weight:900;font-size:138px;line-height:1.25;color:#0f766e;margin-top:14px">${answer}</div>
+      <div style="font-weight:700;font-size:30px;color:#4b5563;margin-top:14px">${sub}</div>
+      <div class="brand" style="margin-top:auto;color:#1f2937;font-size:30px">${logo(48)}時短ラボ</div>
+    </div></div>`];
+
 const pages = {
   // アイコン：ロゴ（時計）をそのまま全面に。円で切り抜かれても時計は欠けない
   icon: [660, 660, `<div style="width:660px;height:660px;background:#0f766e">${LOGO.replace('<svg', '<svg width="660" height="660" style="display:block"')}</div>`],
@@ -111,6 +119,10 @@ const pages = {
     <div style="position:absolute;right:70px;bottom:56px;display:flex;flex-direction:column;gap:14px;width:330px">
       ${['今週のプロンプト5本','そのまま使える文例','テンプレートの更新'].map((x,i)=>`<div style="background:#fff;border-radius:16px;padding:14px 20px;display:flex;align-items:center;gap:14px;box-shadow:0 10px 24px rgba(0,0,0,.25);transform:translateX(${i*-18}px)"><span style="width:40px;height:40px;border-radius:10px;background:#ecfdf9;color:#0f766e;font-weight:900;font-size:24px;display:flex;align-items:center;justify-content:center">✓</span><span style="color:#1f2937;font-weight:700;font-size:24px">${x}</span></div>`).join('')}
     </div></div>`],
+
+  // 無料記事の見出し画像（題名の「答え」を大きく見せる）
+  'free-eigyobi': freeCard('12/25に「5営業日以内」と<br>言われたら、期限は', '1/7（木）', '年末年始の営業日の数え方'),
+  'free-gyakusan': freeCard('手取り10万円ほしいとき、<br>請求する報酬は', '111,370円', '源泉徴収の逆算（消費税を別に請求しない場合）'),
 };
 
 (async () => {
