@@ -114,3 +114,5 @@
 - 2026-12-23: 直近7日のPVは6（Google 3・Yahoo 1）で、無料ツール側は月謝の解説（gessha-receipt 2、templates/gessha 1）に人が来ている。流入のあるページを先に直す方針で、月謝の領収書の解説に見本・見本入りで開く領収書ツール（`/tools/invoice/?type=receipt&sample=gessha`／`gessha-year`）・台帳への入口を追加。日割り計算もURLで条件を渡せる（`?amount=100000&start=2026-12-01&end=2026-12-25&basis=month`。basis は month／year）。
 - 2026-12-23: 収入印紙の書き方に注意：個人の先生の謝礼・講演料・原稿料の受取書は「営業に関しない」として非課税とされる例がある（国税庁 質疑応答事例「茶道教授等の謝礼金受取書」）。「個人事業主は5万円以上なら必ず印紙」と書かない。
 - 2026-12-23: note 無料記事の見出し画像を `ops/note/make-note-images.js` で作れるようにした（`free-…`）。
+
+- 2026-12-23 夜: 動画の初回試作（営業日の計算・27秒）。`ops/agents/video/make-video.js` で、台本（scenes/）と公開中のツール画面から縦型の MP4 と字幕を作れる。
