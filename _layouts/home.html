@@ -55,6 +55,22 @@ layout: default
 </section>
 {%- endif %}
 
+{%- comment -%}確定申告の季節（12/1〜3/15 のビルドだけ）の入口。「題名|答えや条件|無料ツール側のパス|計測名」。最後の1枚は事務台帳（note）{%- endcomment -%}
+{%- assign season_md = site.time | date: "%m%d" | plus: 0 -%}
+{%- if site.jimu_toolbox.live and season_md >= 1201 or site.jimu_toolbox.live and season_md <= 315 -%}
+{%- assign season_list = "12月の売上|入金が1月ならどちらの年？|guides/uriage-keijo/|uriage-keijo;年末にやること|申告が楽になるチェックリスト|guides/kakutei-junbi/|kakutei-junbi;経費帳を作る|科目の一覧と集計の式|guides/keihi-excel/|keihi-excel" | split: ";" %}
+<h2 class="section-title">確定申告の準備</h2>
+<section class="topics" aria-label="確定申告の準備">
+  {%- for t in season_list -%}
+  {%- assign f = t | split: "|" -%}
+  <a class="topic" href="{{ site.jimu_toolbox.url }}{{ f[2] }}" data-goatcounter-click="to-guides-{{ f[3] }}-home"><strong>{{ f[0] }}</strong><span>{{ f[1] }}</span></a>
+  {%- endfor -%}
+  {%- if site.jimu_toolbox.daicho_note_url -%}
+  <a class="topic" href="{{ site.jimu_toolbox.daicho_note_url }}" rel="noopener" data-goatcounter-click="buy-note-daicho-season-home"><strong>1年分を1冊で</strong><span>事務台帳（note・1,480円）</span></a>
+  {%- endif -%}
+</section>
+{%- endif %}
+
 {{ content }}
 
 <section id="latest" class="latest">

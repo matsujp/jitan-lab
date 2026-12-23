@@ -105,7 +105,7 @@ https://matsujp.github.io/jitan-lab/2026/12/14/claude-shigoto-tsukaikata/
 https://matsujp.github.io/jitan-lab/2026/12/15/ai-gijiroku-youyaku-prompt/
 ```
 
-## 8. 12/25に「5営業日以内」と言われたら、期限は1/7。年末年始の営業日の数え方｜状態：未投稿（12/24に投稿。12/23に題名と本文を見直し）
+## 8. 12/25に「5営業日以内」と言われたら、期限は1/7。年末年始の営業日の数え方｜状態：投稿済(2026-12-24 07:46・https://note.com/jitanlab/n/nfdd616efbfdf)｜見出し画像あり。公開2〜3日後（12/26〜27）にPVを書く
 
 見出し画像：img/free-eigyobi.png（無料記事はこれまで見出し画像なし。画像ありとなしでPVを比べる）
 
@@ -137,7 +137,7 @@ https://matsujp.github.io/jimu-toolbox/tools/business-days/?start=2026-12-25&n=5
 https://note.com/jitanlab/n/n05c2240107b8
 ```
 
-## 7. 手取りで決めた報酬、請求額はいくら？源泉徴収の逆算を電卓なしで｜状態：投稿済(2026-12-21・https://note.com/jitanlab/n/n837228973ea4)｜公開2日後（12/23 07:38）：インプレッション10・PV「-」・スキ1
+## 7. 手取りで決めた報酬、請求額はいくら？源泉徴収の逆算を電卓なしで｜状態：投稿済(2026-12-21・https://note.com/jitanlab/n/n837228973ea4)｜公開2日後（12/23 07:38）：インプレッション10・PV「-」・スキ1｜公開3日後（12/24 07:41）：インプレッション13・PV「-」・スキ1
 
 つなげる先：https://matsujp.github.io/jimu-toolbox/tools/withholding/ ／ 事務台帳（note）
 ハッシュタグ：#フリーランス #個人事業主 #源泉徴収
