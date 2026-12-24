@@ -118,6 +118,20 @@ description: "ひとり社長・個人事業主向けの業務プロンプト集
 <div class="buy-box"><span class="btn btn-disabled btn-lg">準備中（近日公開）</span><span class="buy-box-note">販売開始のお知らせを受け取る</span><span class="presale-follow"><a class="btn btn-ghost" href="{{ site.bluesky_url }}" rel="noopener" target="_blank">Blueskyでフォロー</a><a class="btn btn-ghost" href="{% include feedly-url.html %}" rel="noopener" target="_blank">Feedlyで購読（RSS）</a></span><span>それまでは<a href="{{ '/prompts/' | relative_url }}">無料のプロンプト一覧</a>をどうぞ</span></div>
 {% endif %}
 
+{% if via_note and site.note_set_url %}
+### 請求と経費の管理もまとめるなら
+
+文章づくりはこのプロンプト集、請求・入金・経費の記録と確定申告前の集計はExcelの「ひとり事業の事務台帳」、と分けて使えます。2つをまとめたセットは、単品の合計2,460円のところ{{ site.note_set_price }}円です。
+
+<ul class="prompt-links">
+<li><a href="{{ site.note_set_url }}" rel="noopener" data-goatcounter-click="buy-note-set-products">プロンプト50＋事務台帳のセット（{{ site.note_set_price }}円）</a></li>
+<li><a href="{{ site.jimu_toolbox.daicho_note_url }}" rel="noopener" data-goatcounter-click="buy-note-daicho-products">事務台帳だけ（1,480円）</a></li>
+<li><a href="{{ site.jimu_toolbox.url }}{{ site.jimu_toolbox.templates_path }}" data-goatcounter-click="to-templates-products">事務台帳の中身と無料版を見る</a></li>
+</ul>
+
+<small>※どちらかをすでに購入した方は、セットではなく残りの1つを単品でお選びください。</small>
+{% endif %}
+
 ### よくある質問
 
 <div class="faq-list">

@@ -117,3 +117,4 @@
 
 - 2026-12-23 夜: 動画の初回試作（営業日の計算・27秒）。`ops/agents/video/make-video.js` で、台本（scenes/）と公開中のツール画面から縦型の MP4 と字幕を作れる。
 - 2026-12-24: note の無料記事に見出し画像を入れて投稿できた（手順は ops/growth/README.md）。トップに「確定申告の準備」の入口4つを追加（12/1〜3/15 のビルドのときだけ表示。計測 to-guides-…-home／buy-note-daicho-season-home）。
+- 2026-12-25: 有料マガジン「時短セット」（プロンプト50＋事務台帳、1,980円）がサイトのどこからもリンクされていなかったので、商品ページとテンプレートのページに入口を追加（計測 buy-note-set-products／buy-note-set-templates）。価格とURLは _config.yml の note_set_price・note_set_url（無料ツール側は templates.set_*）。単品の価格を変えたら両方を見直す。

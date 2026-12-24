@@ -22,6 +22,9 @@ product_name: "ひとり社長の仕事が速くなるプロンプト50"
 product_url: ""
 # note の記事URL（ops/note/）。自サイトの決済（product_url＋tokushoho_ready）が始まるまでの間、購入ボタンの行き先になる。決済と特商法の開示請求の窓口は note
 note_product_url: "https://note.com/jitanlab/n/ndf1894cb4799"
+# 有料マガジン「ひとり事業の時短セット（プロンプト50＋事務台帳）」。単品合計は 980＋1,480＝2,460円。単品の価格を変えたら見直す（jimu-toolbox の templates.set_note_url と同じ）
+note_set_url: "https://note.com/jitanlab/m/mcec0d7123382"
+note_set_price: "1,980"
 # note のアカウント（無料記事・有料記事の一覧）。フッター・記事末・about から案内する
 note_url: "https://note.com/jitanlab"
 # 特定商取引法に基づく表記（tokushoho.md）。けいさんの確認後に埋め、ops/launch.md の手順で公開する
