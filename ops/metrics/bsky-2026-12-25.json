@@ -1,0 +1,231 @@
+{
+ "followers": 3,
+ "posts": 25,
+ "recent": [
+  {
+   "uri": "at://did:plc:witdi536vfue7owcojxdpalo/app.bsky.feed.post/3n5ijpqpzlu2o",
+   "created": "2026-12-25T11:49:40.989771Z",
+   "text": "報酬から引かれる源泉徴収税の10.21%。2027年1月からは、内訳が「復興特別所得税2.1%」から「復興特別所得税1.",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0
+  },
+  {
+   "uri": "at://did:plc:witdi536vfue7owcojxdpalo/app.bsky.feed.post/3n5h5qiqx572d",
+   "created": "2026-12-24T22:42:41.594657Z",
+   "text": "保護者から「1年分の月謝の領収書がほしい」と頼まれたら、但し書きはこう書きます。\n\n「〇〇さん 2026年1月〜12月分",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0
+  },
+  {
+   "uri": "at://did:plc:witdi536vfue7owcojxdpalo/app.bsky.feed.post/3n5fz7dwuzz2o",
+   "created": "2026-12-24T11:48:51.456637Z",
+   "text": "12月末締め翌月末払いの請求、2027年1月31日は日曜日です。前倒しなら1/29（金）、後ろ倒しなら2/1（月）。\n\n",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0
+  },
+  {
+   "uri": "at://did:plc:witdi536vfue7owcojxdpalo/app.bsky.feed.post/3n5enf2duii2c",
+   "created": "2026-12-23T22:44:37.725314Z",
+   "text": "年内の営業日は、今日を入れてあと何日？\n\n12/29から休みなら、12/24（木）・25（金）・28（月）の3日です。\n",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0
+  },
+  {
+   "uri": "at://did:plc:witdi536vfue7owcojxdpalo/app.bsky.feed.post/3n5diqkinos2k",
+   "created": "2026-12-23T11:48:56.151757Z",
+   "text": "ChatGPTやClaudeの答えが一般論ばかりになるときは、頼み方に次の4つがそろっているか見直してみてください。\n\n",
+   "likes": 1,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0
+  },
+  {
+   "uri": "at://did:plc:witdi536vfue7owcojxdpalo/app.bsky.feed.post/3n5c54p5m5y2k",
+   "created": "2026-12-22T22:48:18.736869Z",
+   "text": "月の途中で契約が終わるとき、今月分の報酬はいくらになる？\n\n月額10万円の仕事を12月25日で終えるなら\n・その月の日数",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0
+  },
+  {
+   "uri": "at://did:plc:witdi536vfue7owcojxdpalo/app.bsky.feed.post/3n5aybikpsy2g",
+   "created": "2026-12-22T11:48:51.732102Z",
+   "text": "AIが作ったメールの下書き、ちょっと惜しいときは一から頼み直さなくて大丈夫です。\n\n・長い →「要点だけ残して3行に」\n",
+   "likes": 1,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0
+  },
+  {
+   "uri": "at://did:plc:witdi536vfue7owcojxdpalo/app.bsky.feed.post/3n57motu4u62b",
+   "created": "2026-12-21T22:48:54.427210Z",
+   "text": "「20日締め翌月10日払い」の取引先に、今日12/22に納品したら、入金はいつ？\n\n・12/20までの納品 → 1/10",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0
+  },
+  {
+   "uri": "at://did:plc:witdi536vfue7owcojxdpalo/app.bsky.feed.post/3n56hrslxvm2a",
+   "created": "2026-12-21T11:48:24.689947Z",
+   "text": "年末に1年分の請求・入金・経費をまとめるとき、表がばらばらだと確定申告の準備に時間がかかります。\n\n「ひとり事業の事務台",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0
+  },
+  {
+   "uri": "at://did:plc:witdi536vfue7owcojxdpalo/app.bsky.feed.post/3n5543nq5mp2a",
+   "created": "2026-12-20T22:46:30.965949Z",
+   "text": "年末の「5営業日以内に返事します」、期限はいつ？\n\n・今日12/21(月)から → 12/28(月)\n・12/25(金)",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0
+  },
+  {
+   "uri": "at://did:plc:witdi536vfue7owcojxdpalo/app.bsky.feed.post/3n53xcskfun22",
+   "created": "2026-12-20T11:48:23.088551Z",
+   "text": "記事で公開しているプロンプトを、1ページにまとめました。\n\nメールの返信・お断り・催促、議事録の要約、見積書の送付文、資",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0
+  },
+  {
+   "uri": "at://did:plc:witdi536vfue7owcojxdpalo/app.bsky.feed.post/3n52lhoxbpc2b",
+   "created": "2026-12-19T22:43:42.218389Z",
+   "text": "自宅で仕事をしているなら、家賃や電気代の一部は「家事按分」で経費にできます。\n\n例：家賃が月8万円（年96万円）、40㎡",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0
+  },
+  {
+   "uri": "at://did:plc:witdi536vfue7owcojxdpalo/app.bsky.feed.post/3n4zgtvqiuk2d",
+   "created": "2026-12-19T11:48:23.466720Z",
+   "text": "見積書や請求の事務でAIに任せてよいのは「送付文」「作業内容の説明」「伝えにくい条件の言い方」などの文章づくり。\n\n金額",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0
+  },
+  {
+   "uri": "at://did:plc:witdi536vfue7owcojxdpalo/app.bsky.feed.post/3n4y2zbxqqs2y",
+   "created": "2026-12-18T22:43:59.164841Z",
+   "text": "報酬から源泉徴収（10.21%）が引かれる仕事は、受け取りたい手取りから逆算して請求額を決めると安心です。\n\n例：振込で",
+   "likes": 1,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0
+  },
+  {
+   "uri": "at://did:plc:witdi536vfue7owcojxdpalo/app.bsky.feed.post/3n4wwewzfhc23",
+   "created": "2026-12-18T11:48:22.243751Z",
+   "text": "年末年始を12/29〜1/3の休みにすると、仕事納めは12/28（月）、仕事始めは1/4（月）。銀行は12/30（水）ま",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0
+  },
+  {
+   "uri": "at://did:plc:witdi536vfue7owcojxdpalo/app.bsky.feed.post/3n4vkj6pcru2y",
+   "created": "2026-12-17T22:43:19.557248Z",
+   "text": "見積書を出すときは、金額だけでなく「有効期限」と「前提条件」も書いておくのがコツです。\n\n例：有効期限は発行日から1か月",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0
+  },
+  {
+   "uri": "at://did:plc:witdi536vfue7owcojxdpalo/app.bsky.feed.post/3n4ufvw2ftn2y",
+   "created": "2026-12-17T11:48:18.915881Z",
+   "text": "打ち合わせのメモをAIで議事録にするときのコツは、「形式を決めて、記録にないことは書かせない」こと。\n\n決まったこと／相",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0
+  },
+  {
+   "uri": "at://did:plc:witdi536vfue7owcojxdpalo/app.bsky.feed.post/3n4szz35lhg2a",
+   "created": "2026-12-16T22:42:40.209015Z",
+   "text": "AIへの頼み方に迷うときは、いきなり書かせず「先に質問して」と頼むのがコツです。\n\n「すぐに書き始めず、必要な情報を質問",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0
+  },
+  {
+   "uri": "at://did:plc:witdi536vfue7owcojxdpalo/app.bsky.feed.post/3n4rvhgabje2f",
+   "created": "2026-12-16T11:48:32.893333Z",
+   "text": "Claudeは、長い文書を読む・文章を整える・構成を考える、といった仕事で使いやすいツールです。\n\nChatGPTとどち",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0
+  },
+  {
+   "uri": "at://did:plc:witdi536vfue7owcojxdpalo/app.bsky.feed.post/3n4qjmh3ixm2b",
+   "created": "2026-12-15T22:43:56.856372Z",
+   "text": "見積・請求の事務でAIを使うときのコツは「文章はAI、数字は自分とソフト」と分けること。\n\n送付メールや作業内訳の説明は",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0
+  },
+  {
+   "uri": "at://did:plc:witdi536vfue7owcojxdpalo/app.bsky.feed.post/3n4pf7j4qrx23",
+   "created": "2026-12-15T11:52:28.266564Z",
+   "text": "AIを仕事に使いたいけれど、何から任せればいいか迷っていませんか。\n\n向いているのは「材料はあるのに、形を整えるのに時間",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0
+  },
+  {
+   "uri": "at://did:plc:witdi536vfue7owcojxdpalo/app.bsky.feed.post/3n4kaubqjfg2m",
+   "created": "2026-12-13T10:51:17.331814Z",
+   "text": "請求書の作成と、源泉徴収税・消費税の計算ができる無料のツール集「事務の道具箱」を公開しました。登録なし、ブラウザだけで使",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0
+  },
+  {
+   "uri": "at://did:plc:witdi536vfue7owcojxdpalo/app.bsky.feed.post/3n4j7nnvr7d2f",
+   "created": "2026-12-13T00:57:02.020872Z",
+   "text": "AIを仕事に取り入れるとき、最初の一歩は「毎週くり返している文章の仕事を1つ選ぶ」ことです。\n\nお礼メール、打ち合わせメ",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0
+  },
+  {
+   "uri": "at://did:plc:witdi536vfue7owcojxdpalo/app.bsky.feed.post/3n4hw3bgqdz25",
+   "created": "2026-12-12T12:33:02.315801Z",
+   "text": "時短ラボです。ひとり社長・個人事業主・フリーランスの方に向けて、メール返信・見積・議事録・SNS投稿などを速くする「コピ",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0
+  },
+  {
+   "uri": "at://did:plc:witdi536vfue7owcojxdpalo/app.bsky.feed.post/3n4hpzwqnws2t",
+   "created": "2026-12-12T10:44:55.052491Z",
+   "text": "メールの返信をAIに頼むとき、「この件に返信して」だけだと無難で曖昧な文面になりがちです。\n\n先に次の4つを決めて一緒に",
+   "likes": 1,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0
+  }
+ ]
+}
