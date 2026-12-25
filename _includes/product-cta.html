@@ -28,6 +28,9 @@
     {%- elsif site.note_product_url and site.note_product_url != "" %}
     <a class="btn btn-accent" href="{{ site.note_product_url }}" rel="noopener" data-goatcounter-click="buy-note-prompts50-{{ page.url | slugify }}">noteで購入する（980円）</a>
     <a class="btn-link" href="{{ '/products/' | relative_url }}">内容を詳しく見る →</a>
+    {%- if site.note_set_url %}
+    <p class="product-cta-set"><a class="btn-link" href="{{ site.note_set_url }}" rel="noopener" data-goatcounter-click="buy-note-set-{{ page.url | slugify }}">Excelの事務台帳とのセット（{{ site.note_set_price }}円）→</a></p>
+    {%- endif %}
     {%- else %}
     <a class="btn btn-primary" href="{{ '/products/' | relative_url }}">内容と無料サンプルを見る</a>
     <span class="product-cta-note">近日販売開始<span class="product-cta-follow">お知らせは<a href="{{ site.bluesky_url }}" rel="noopener" target="_blank">Blueskyで</a></span></span>

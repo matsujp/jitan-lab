@@ -119,3 +119,4 @@
 - 2026-12-24: note の無料記事に見出し画像を入れて投稿できた（手順は ops/growth/README.md）。トップに「確定申告の準備」の入口4つを追加（12/1〜3/15 のビルドのときだけ表示。計測 to-guides-…-home／buy-note-daicho-season-home）。
 - 2026-12-25: 有料マガジン「時短セット」（プロンプト50＋事務台帳、1,980円）がサイトのどこからもリンクされていなかったので、商品ページとテンプレートのページに入口を追加（計測 buy-note-set-products／buy-note-set-templates）。価格とURLは _config.yml の note_set_price・note_set_url（無料ツール側は templates.set_*）。単品の価格を変えたら両方を見直す。
 - 2026-12-25 夜: 和暦・西暦の変換もURLで条件を渡せる（`?year=1999`＝西暦→和暦、`?era=R&n=9`＝和暦→西暦。era は R・H・S・T・M）。「令和9年 西暦」が検索5位で表示されていたため、題名と説明文に答えを入れ、早見表をHTMLにも出した。12/30夜の投稿のリンクを条件入りに変更。
+- 2026-12-26: 記事末などの商品カード（_includes/product-cta.html）に時短セット（1,980円）への入口を追加（計測 buy-note-set-<ページ名>）。領収書ツールに見本 `?type=receipt&sample=lesson`（レッスン代1回分）。月謝の見本の月と年は開いた日から自動で決まる。Bluesky の 12/29〜1/3 朝を予約。
