@@ -538,7 +538,7 @@ noteのプロンプト集の記事では、収録している50本のうち3本�
 #教室運営 #Excel
 ```
 
-### H3 月謝・生徒台帳の完全版をnoteに｜状態：未使用（リンク：https://note.com/jitanlab/n/n956543546e8d 。月曜 evening の商品告知枠で）
+### H3 月謝・生徒台帳の完全版をnoteに｜状態：使用予定(2027/1/4 夜・queue.json)（リンク：https://note.com/jitanlab/n/n956543546e8d 。月曜 evening の商品告知枠で）
 ```
 個人教室の月謝・生徒台帳の完全版をnoteに置きました（1,980円）。
 

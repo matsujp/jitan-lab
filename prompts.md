@@ -18,7 +18,7 @@ seo:
 {%- endcomment -%}
 時短ラボの記事で無料公開しているプロンプト（AIへの指示文）を、記事ごとにまとめました。気になるものを選ぶと、記事の中のそのプロンプトへ移動します。どれもコピーして、[ ]の中を自分の仕事に合わせて書き換えるだけで使えます。
 
-{%- assign total = 0 %}
+{%- assign total = 0 %}{% assign shown = 0 %}
 {% for post in site.posts %}
 {%- assign items = "" -%}
 {%- assign chunks = post.content | split: '<h2 id="' -%}
@@ -42,11 +42,19 @@ seo:
 {%- if items != "" %}
 {%- assign n = items | split: '<li>' | size | minus: 1 -%}
 {%- assign total = total | plus: n %}
+{%- assign shown = shown | plus: 1 %}
 <section class="prompt-group">
 <h2 class="prompt-group-title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
 <p class="prompt-group-meta"><span class="chip">{{ post.tags | first | default: "記事" }}</span>{{ post.date | date: "%Y年%-m月%-d日" }}・{{ n }}本</p>
 <ul class="prompt-links">{{ items }}</ul>
 </section>
+{%- if shown == 2 and site.note_product_url and site.note_product_url != "" %}
+<aside class="prompt-group" aria-label="プロンプト集のご案内">
+<h2 class="prompt-group-title">まとめて手元に置くなら、50本入りのプロンプト集</h2>
+<p>メール・資料・営業・SNS・経理・顧客対応・企画の7分野を、PDFとコピー用テキストで1つにまとめています（980円）。中身の一覧と無料サンプル3本を見てから選べます。</p>
+<p><a class="btn btn-primary" href="{{ '/products/' | relative_url }}" data-goatcounter-click="to-products-prompts-top">50本の一覧とサンプルを見る</a> <a class="btn-link" href="{{ site.note_product_url }}" rel="noopener" data-goatcounter-click="buy-note-prompts50-prompts-top">noteで購入する（980円）→</a></p>
+</aside>
+{%- endif %}
 {%- endif -%}
 {% endfor %}
 
@@ -74,8 +82,8 @@ seo:
 見積書や請求書の送付文はプロンプトで下書きし、金額や税の計算は計算ツールで、と分けるとミスを防ぎやすくなります。{{ site.jimu_toolbox.name }}では、請求書の作成と税の計算が登録なし・無料でできます。
 
 <ul class="prompt-links">
-<li><a href="{{ site.jimu_toolbox.url }}{{ site.jimu_toolbox.invoice_path }}">請求書・見積書を無料で作る</a></li>
-<li><a href="{{ site.jimu_toolbox.url }}tools/withholding/">源泉徴収税を計算する</a></li>
+<li><a href="{{ site.jimu_toolbox.url }}{{ site.jimu_toolbox.invoice_path }}" data-goatcounter-click="to-tools-invoice-prompts">請求書・見積書を無料で作る</a></li>
+<li><a href="{{ site.jimu_toolbox.url }}tools/withholding/" data-goatcounter-click="to-tools-withholding-prompts">源泉徴収税を計算する</a></li>
 </ul>
 {%- endif %}
 
