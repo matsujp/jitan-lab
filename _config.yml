@@ -63,6 +63,9 @@ jimu_toolbox:
   templates_path: templates/
   # 事務台帳（完全版）の note 記事。jimu-toolbox の templates.daicho_note_url と同じ
   daicho_note_url: "https://note.com/jitanlab/n/n05c2240107b8"
+  # 個人教室の月謝・生徒台帳（完全版）の note 記事と価格。jimu-toolbox の templates.gessha_* と同じ
+  gessha_note_url: "https://note.com/jitanlab/n/n956543546e8d"
+  gessha_price: "1,980"
 # --- 計測・検索登録（値を入れるだけで有効になる。空のあいだは何も出力しない） ---
 # Google Search Console の「HTMLタグ」の content の値（けいさんの所有確認後に記入）
 search_console_verification: "T326mb3QLlRQlt7lfHZsd7hetWhzQI8HixHbYZOwywE"
