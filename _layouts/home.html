@@ -71,6 +71,21 @@ layout: default
 </section>
 {%- endif %}
 
+{%- comment -%}個人教室の先生向けの入口。検索から人が来ている月謝の解説と、月謝・生徒台帳（無料版・note の完全版）へ{%- endcomment -%}
+{%- if site.jimu_toolbox.live -%}
+{%- assign school_list = "月謝の領収書|但し書きと宛名の見本|guides/gessha-receipt/|to-guides-gessha-receipt-home;月謝の管理表|未納が分かる式と作り方|guides/gessha-excel/|to-guides-gessha-excel-home;月謝・生徒台帳|生徒20人まで無料のExcel|templates/gessha/|to-templates-gessha-blog-home" | split: ";" %}
+<h2 class="section-title">個人教室の先生へ</h2>
+<section class="topics" aria-label="個人教室の先生へ">
+  {%- for t in school_list -%}
+  {%- assign f = t | split: "|" -%}
+  <a class="topic" href="{{ site.jimu_toolbox.url }}{{ f[2] }}" data-goatcounter-click="{{ f[3] }}"><strong>{{ f[0] }}</strong><span>{{ f[1] }}</span></a>
+  {%- endfor -%}
+  {%- if site.jimu_toolbox.gessha_note_url -%}
+  <a class="topic" href="{{ site.jimu_toolbox.gessha_note_url }}" rel="noopener" data-goatcounter-click="buy-note-gessha-blog-home"><strong>200人まで＋集計</strong><span>台帳の完全版（note・{{ site.jimu_toolbox.gessha_price }}円）</span></a>
+  {%- endif -%}
+</section>
+{%- endif %}
+
 {{ content }}
 
 <section id="latest" class="latest">
