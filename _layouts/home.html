@@ -58,7 +58,10 @@ layout: default
 {%- comment -%}確定申告の季節（12/1〜3/15 のビルドだけ）の入口。「題名|答えや条件|無料ツール側のパス|計測名」。最後の1枚は事務台帳（note）{%- endcomment -%}
 {%- assign season_md = site.time | date: "%m%d" | plus: 0 -%}
 {%- if site.jimu_toolbox.live and season_md >= 1201 or site.jimu_toolbox.live and season_md <= 315 -%}
-{%- assign season_list = "12月の売上|入金が1月ならどちらの年？|guides/uriage-keijo/|uriage-keijo;年末にやること|申告が楽になるチェックリスト|guides/kakutei-junbi/|kakutei-junbi;経費帳を作る|科目の一覧と集計の式|guides/keihi-excel/|keihi-excel" | split: ";" %}
+{%- assign season_list = "12月の売上|入金が1月ならどちらの年？|guides/uriage-keijo/|uriage-keijo;年末にやること|申告が楽になるチェックリスト|guides/kakutei-junbi/|kakutei-junbi;経費帳を作る|科目の一覧と集計の式|guides/keihi-excel/|keihi-excel" -%}
+{%- comment -%}年が明けたら（1/1〜3/15）1月から始める人向けの答えに切り替える{%- endcomment -%}
+{%- if season_md <= 315 -%}{%- assign season_list = "申告の期限は？|所得税は3/15、消費税は3/31|guides/kakutei-junbi/#kigen|kakutei-kigen;1月から始める|明細→売上→経費の順番|guides/kakutei-junbi/#january|kakutei-january;支払調書がない|届かなくても申告できる|guides/shiharai-chosho/|shiharai-chosho;12月の売上|入金が1月ならどちらの年？|guides/uriage-keijo/|uriage-keijo;経費帳を作る|科目の一覧と集計の式|guides/keihi-excel/|keihi-excel" -%}{%- endif -%}
+{%- assign season_list = season_list | split: ";" %}
 <h2 class="section-title">確定申告の準備</h2>
 <section class="topics" aria-label="確定申告の準備">
   {%- for t in season_list -%}
