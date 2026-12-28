@@ -8,7 +8,7 @@ description: "ひとり社長・個人事業主向けの業務プロンプト集
 ---
 ## どんなプロンプト集？
 
-ひとりで事業を回している方が、毎日の「書く・まとめる・考える」仕事をAIに任せるためのプロンプト集です。コピーして、【 】の部分を書き換えて貼り付けるだけで使えます。
+ひとりで事業を回している方が、毎日の「書く・まとめる・考える」仕事をAIに任せるためのプロンプト集です。コピーして、【&nbsp;】の部分を書き換えて貼り付けるだけで使えます。
 
 ### こんな方に
 - メール返信や見積もりの文面づくりに毎日時間を取られている
@@ -51,11 +51,11 @@ description: "ひとり社長・個人事業主向けの業務プロンプト集
 ### 中身はこんな感じです
 <div class="pdf-preview">
   <figure><img src="{{ '/assets/img/product-cover.jpg' | relative_url }}" alt="プロンプト集の表紙" width="639" height="905" loading="lazy"><figcaption>表紙（A4・全23ページ）</figcaption></figure>
-  <figure><img src="{{ '/assets/img/product-page.jpg' | relative_url }}" alt="本文ページの例。プロンプトごとに使う場面、書き換える箇所、コツを掲載" width="639" height="905" loading="lazy"><figcaption>本文の例：書き換える【 】に色が付いています</figcaption></figure>
+  <figure><img src="{{ '/assets/img/product-page.jpg' | relative_url }}" alt="本文ページの例。プロンプトごとに使う場面、書き換える箇所、コツを掲載" width="639" height="905" loading="lazy"><figcaption>本文の例：書き換える【&nbsp;】に色が付いています</figcaption></figure>
 </div>
 
 ### 無料サンプル（収録プロンプトから3本） {#free-samples}
-実際の収録内容をそのまま3本公開します。【 】の部分を書き換えて、ChatGPT・Claude・Geminiに貼り付けてください。
+実際の収録内容をそのまま3本公開します。【&nbsp;】の部分を書き換えて、ChatGPT・Claude・Geminiに貼り付けてください。
 
 <span class="chip">メール・連絡｜全8本</span>**No.4 支払い・納期の催促**
 ```
@@ -142,7 +142,7 @@ A. はい。無料版でも使えるものを中心に収録しています。�
 </div></details>
 <details class="faq-item"><summary>Q. AIを使ったことがなくても大丈夫ですか？</summary><div class="faq-a" markdown="1">
 
-A. コピーして【 】を書き換えるだけの形にしています。冒頭に、すべてのプロンプトの土台になる「基本の型」と、使う前に守ってほしい注意点をまとめています。
+A. コピーして【&nbsp;】を書き換えるだけの形にしています。冒頭に、すべてのプロンプトの土台になる「基本の型」と、使う前に守ってほしい注意点をまとめています。
 
 </div></details>
 <details class="faq-item"><summary>Q. どんな形式で届きますか？</summary><div class="faq-a" markdown="1">
@@ -167,7 +167,7 @@ A. デジタル商品の性質上、購入後の返品・返金はお受けし�
 </div></details>
 <details class="faq-item"><summary>Q. 業種が限られますか？</summary><div class="faq-a" markdown="1">
 
-A. メール・資料・事務など、業種を問わない仕事を中心にしています。【 】に自分の業種や状況を入れて使います。
+A. メール・資料・事務など、業種を問わない仕事を中心にしています。【&nbsp;】に自分の業種や状況を入れて使います。
 
 </div></details>
 <details class="faq-item"><summary>Q. 向いていないのはどんな人ですか？</summary><div class="faq-a" markdown="1">

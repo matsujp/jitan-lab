@@ -411,7 +411,8 @@
   "link": "https://matsujp.github.io/jimu-toolbox/tools/due-date/?date=2026-11-30&close=end&month=1&pay=end&hol=prev",
   "title": "支払期日の計算ツール｜月末締め翌月末払い・20日締め翌月10日払いの入金日",
   "desc": "締め日と支払日を選ぶだけで入金日が分かる無料ツール。12月分を月末締め翌月末払いにすると2027年1月31日（日）で、前倒しなら1月29日（金）、後ろ倒しなら2月1日（月）。土日祝日の調整は自動。納品日から60日以内かどうか（取適法・フリーランス法の目安）も表示します。",
-  "posted_uri": null
+  "posted_uri": "at://did:plc:witdi536vfue7owcojxdpalo/app.bsky.feed.post/3n5r7lrhdhc2c",
+  "posted_at": "2026-12-29T07:42:29+09:00"
  },
  {
   "date": "2026-12-30",
