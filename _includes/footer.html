@@ -20,6 +20,8 @@
         <a href="{{ '/products/' | relative_url }}">プロンプト集</a>
         {%- if site.jimu_toolbox.live %}
         <a href="{{ site.jimu_toolbox.url }}">{{ site.jimu_toolbox.name }}<span class="footer-note">無料の請求書・税計算ツール</span></a>
+        <a href="{{ site.jimu_toolbox.url }}{{ site.jimu_toolbox.templates_path }}" data-goatcounter-click="to-templates-blog-footer">請求台帳・事務台帳<span class="footer-note">入金・経費のExcel</span></a>
+        <a href="{{ site.jimu_toolbox.url }}/templates/gessha/" data-goatcounter-click="to-templates-gessha-blog-footer">月謝・生徒台帳<span class="footer-note">個人教室向けのExcel</span></a>
         {%- endif %}
       </div>
       <div class="footer-group">
