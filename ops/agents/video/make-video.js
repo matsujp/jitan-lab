@@ -7,7 +7,7 @@
  * 出力：<名前>.mp4、<名前>.srt、確認用の静止画（場面ごとに1枚）。MP4 はコミットせず Drive に置く。
  *
  * 台本の書き方：module.exports = { shots, scenes }
- *   shots : { 名前: { url, selector, hide } }     hide は写さない要素（任意）。撮った画像は場面の html(shots) で data URL として使える
+ *   shots : { 名前: { url, selector, hide, css } }     hide は写さない要素、css は撮影のときだけ足すCSS（どちらも任意）。撮った画像は場面の html(shots) で data URL として使える
  *   scenes: [{ sec, caption, html }]              data-at="1.2" を付けた要素は、場面の1.2秒後に現れる
  */
 const fs = require('fs');
@@ -53,10 +53,11 @@ const time = t => new Date(Math.round(t * 1000)).toISOString().slice(11, 23).rep
 
   const mobile = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2.5, isMobile: true, locale: 'ja-JP' });
   const images = {};
-  for (const [key, { url, selector, hide }] of Object.entries(shots)) {
+  for (const [key, { url, selector, hide, css: extra }] of Object.entries(shots)) {
     const page = await mobile.newPage();
     await page.goto(url, { waitUntil: 'networkidle' });
     if (hide) await page.addStyleTag({ content: `${hide}{display:none!important}` });
+    if (extra) await page.addStyleTag({ content: extra });
     images[key] = 'data:image/png;base64,' + (await page.locator(selector).first().screenshot()).toString('base64');
     await page.close();
   }
