@@ -4,6 +4,7 @@
   python3 scripts/metrics.py snapshot [--jimu PATH]   # ops/metrics/daily-<今日JST>.json を書く
   python3 scripts/metrics.py compare [DAYS]           # 直近の snapshot と DAYS 日前（既定7）を比べて差分を表示
   python3 scripts/metrics.py weekly [DAYS]            # 週次レビュー用：直近 DAYS 日（既定7）の「どこから何人来て、何人が購入ボタンを押したか」
+  python3 scripts/metrics.py sources [WEEKS]          # 施策の判定用：流入元別のPVとクリックを、月曜始まりの週ごと（既定3週）に並べた表（Markdown）
 
 取るもの（取れないものは null と理由を errors に残す。推測で埋めない）:
   - articles: _posts の公開済み／予約済みの本数（--jimu で無料ツールの解説・ツール数も）
@@ -103,6 +104,12 @@ def goatcounter(day):
             "referrers": [{"name": r.get("name") or "（直接・不明）", "count": r.get("count")} for r in refs]}
 
 
+def campaigns(rng, h):
+    """キャンペーン別のPV（bsky.py が投稿のリンクに付ける utm_campaign=bluesky など）。"""
+    r = get(f"{GC_SITE}/api/v0/stats/campaigns?{urllib.parse.urlencode(rng)}", headers=h).get("stats", [])
+    return {x.get("name") or "（名前なし）": x.get("count") or 0 for x in r}
+
+
 def weekly(days=7):
     """GoatCounter から直近 days 日をまとめて取り、流入元・サイト別PV・購入ボタンのクリックを表示する。"""
     tok = os.environ.get("GOATCOUNTER_TOKEN")
@@ -130,6 +137,9 @@ def weekly(days=7):
     print("流入元（どこから来たか）:")
     for r in refs or [{"name": "なし", "count": 0}]:
         print(f"  {r.get('name') or '（直接・不明）'}: {r.get('count')}")
+    print("投稿のリンクから（utm_campaign。上の流入元と重なる。2026-12-31 夜以降の投稿から付く）:")
+    for n, c in (campaigns(rng, h) or {"なし": 0}).items():
+        print(f"  {n}: {c}")
     print("上位ページ:")
     for x in sorted([x for x in hits if not x.get("event")], key=lambda x: -(x.get("count") or 0))[:10]:
         print(f"  {x.get('path')}: {x.get('count')}")
@@ -137,6 +147,42 @@ def weekly(days=7):
     for n, c in clicks or [("なし", 0)]:
         print(f"  {n}: {c}")
     print("購入数：note のダッシュボード（sales.md）の売上件数を合わせて書く")
+
+
+def sources(weeks=3):
+    """流入元別のPVを週ごとに並べる（施策 X7＝bsky.app、X8＝Google などの判定用）。
+
+    月曜始まり。今週は昨日までの途中経過。PV合計と流入元の合計は、GoatCounter の数え方の違いで1程度ずれることがある。"""
+    tok = os.environ.get("GOATCOUNTER_TOKEN")
+    if not tok:
+        sys.exit("GOATCOUNTER_TOKEN がない（流入元は取れない）")
+    h = {"Authorization": "Bearer " + tok, "Content-Type": "application/json"}
+    yesterday = datetime.datetime.now(JST).date() - datetime.timedelta(days=1)
+    monday = yesterday - datetime.timedelta(days=yesterday.weekday())
+    cols, pv, refs, camp, clicks = [], [], [], [], []
+    for i in range(weeks - 1, -1, -1):
+        s = monday - datetime.timedelta(days=7 * i)
+        e = min(s + datetime.timedelta(days=6), yesterday)
+        rng = {"start": f"{s}T00:00:00Z", "end": f"{e}T23:59:59Z"}
+        cols.append(f"{s.month}/{s.day}〜{e.month}/{e.day}（{(e - s).days + 1}日）")
+        pv.append(get(f"{GC_SITE}/api/v0/stats/total?{urllib.parse.urlencode(rng)}", headers=h).get("total") or 0)
+        r = get(f"{GC_SITE}/api/v0/stats/toprefs?{urllib.parse.urlencode(rng)}", headers=h).get("stats", [])
+        refs.append({x.get("name") or "（直接・不明）": x.get("count") or 0 for x in r})
+        hits = get(f"{GC_SITE}/api/v0/stats/hits?{urllib.parse.urlencode({**rng, 'limit': 100})}", headers=h).get("hits", [])
+        camp.append(campaigns(rng, h).get("bluesky", 0))
+        ev = [(x.get("path") or "", x.get("count") or 0) for x in hits if x.get("event")]
+        clicks.append((sum(c for n, c in ev if n.startswith("buy-")), sum(c for n, c in ev if not n.startswith("buy-"))))
+    # 判定に使う流入元は、0 でも必ず行を出す
+    names = ["Google", "search.yahoo.co.jp", "bsky.app", "note.com"]
+    names += sorted({n for r in refs for n in r} - set(names))
+    print("| 流入元 | " + " | ".join(cols) + " |")
+    print("|---" * (len(cols) + 1) + "|")
+    for n in names:
+        print(f"| {n} | " + " | ".join(str(r.get(n, 0)) for r in refs) + " |")
+    print("| Bluesky の投稿のリンク（utm_campaign、上と重なる） | " + " | ".join(map(str, camp)) + " |")
+    print("| PV合計 | " + " | ".join(map(str, pv)) + " |")
+    print("| 購入ボタン（buy-） | " + " | ".join(str(c[0]) for c in clicks) + " |")
+    print("| そのほかのクリック | " + " | ".join(str(c[1]) for c in clicks) + " |")
 
 
 def snapshot(jimu=None):
@@ -199,6 +245,8 @@ if __name__ == "__main__":
         snapshot(jimu)
     elif a[0] == "weekly":
         weekly(int(a[1]) if len(a) > 1 else 7)
+    elif a[0] == "sources":
+        sources(int(a[1]) if len(a) > 1 else 3)
     elif a[0] == "compare":
         compare(int(a[1]) if len(a) > 1 else 7)
     else:

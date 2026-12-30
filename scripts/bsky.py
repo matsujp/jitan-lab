@@ -60,6 +60,17 @@ def facets(text):
     return out
 
 
+def with_campaign(url):
+    """自分のサイトへのリンクに utm_campaign=bluesky を付ける（# の前）。
+
+    Bluesky のアプリから開くと参照元が送られず「直接・不明」に入ることがあるため、GoatCounter のキャンペーンで数える。
+    note など他のサイトへのリンクには付けない。queue.json のリンクは元のまま。"""
+    u = urllib.parse.urlsplit(url)
+    if u.netloc != "matsujp.github.io" or "utm_campaign=" in u.query:
+        return url
+    return urllib.parse.urlunsplit(u._replace(query=(u.query + "&" if u.query else "") + "utm_campaign=bluesky"))
+
+
 def remote_og_image(url):
     """ページの og:image を取得（1MB以下）。失敗したら (None, None)。"""
     try:
@@ -88,7 +99,7 @@ def post(text, link=None, title=None, desc=None):
     if f:
         rec["facets"] = f
     if link:
-        ext = {"uri": link, "title": title or "", "description": desc or ""}
+        ext = {"uri": with_campaign(link), "title": title or "", "description": desc or ""}
         img, ctype = None, "image/png"
         if not link.startswith("https://matsujp.github.io/jitan-lab/"):
             # 他サイト（事務の道具箱など）へのリンクは、そのページの og:image を使う
