@@ -13,7 +13,7 @@
 
 ## 週次レビュー（毎週月曜の朝の運用）— 「どこから何人来て、何人が買ったか」
 2026-12-15 けいさんの方針：記事・解説を増やすのはいったん控え、集客の手段を優先する。週1回、流入元→購入までを振り返る。
-1. `python3 scripts/metrics.py weekly 7` で、直近7日のPV（ブログ／無料ツール別）、流入元（どこから来たか）、上位ページ、購入ボタン（buy-note-…）とテンプレート案内（to-templates-…）のクリックを出す。
+1. `python3 scripts/metrics.py weekly 7` で、直近7日のPV（ブログ／無料ツール別）、流入元（どこから来たか）、上位ページ、購入ボタン（buy-note-…）とテンプレート案内（to-templates-…）のクリックを出す。施策の判定には `python3 scripts/metrics.py sources 3` で、流入元別のPVを週ごとに並べた表を使う。Bluesky は、流入元 bsky.app と、投稿のリンクの utm_campaign（bluesky）の両方を見る（アプリから開くと参照元が付かず「直接・不明」に入ることがあるため）。
 2. note のダッシュボード（Claude in Chrome、/sitesettings/stats の「過去7日間」）で、インプレッション・PV・スキ・売上件数を読む。
 3. 実行ログに「週次レビュー」として、次の表を必ず書く：
 
