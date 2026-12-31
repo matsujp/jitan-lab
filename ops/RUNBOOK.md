@@ -140,3 +140,4 @@
 - 2026-12-31: `scripts/bsky.py` は、自分のサイトへのリンクに utm_campaign=bluesky を自動で付ける（queue.json には付けずに書く）。`scripts/metrics.py weekly` に投稿のリンクからのPV、`sources [週数]` に流入元別の週ごとの表を追加。
 - 2026-12-31: 年が変わると意味が変わる「今年・来年・年内」は、公開ページの本文では「12月の年」「納品した年」「2026年」と書く。
 - 2026-12-31 夜: 事務台帳 v1.3（承認待ち）の経費帳の説明も「支払った日」だけだったので、「カードは利用した日。12月に受け取って1月に払う分は12月の日付」に直した（計算式は同じ）。差し替えに使う zip は 12/31 版。無料ツールは `gh api -X POST repos/matsujp/jimu-toolbox/actions/workflows/pages.yml/dispatches -f ref=main` でも再ビルドできる設定（workflow_dispatch あり。この方法での実行は未確認）。
+- 2027-01-01: 記事の公開がない日は定時ビルドが飛ばされ、トップの「確定申告の準備」が日付どおりに切り替わっていなかった（1/1 朝も12月の表示）。`scripts/needs-publish.py` が公開中のトップの data-season と今日の日付を比べ、違うときも再ビルドするようにした（12/1・1/1・3/16）。区切りを変えるときは _layouts/home.html と両方直す。
