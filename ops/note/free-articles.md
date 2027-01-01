@@ -183,7 +183,7 @@ https://matsujp.github.io/jimu-toolbox/guides/uriage-keijo/
 請求書の一覧表に「納品日」の列を足して、1年分の売上を出すExcelの式はこちらです。
 https://matsujp.github.io/jimu-toolbox/guides/invoice-ledger/#kakutei
 
-請求・入金・経費を1年分まとめて、決算書の科目順に集計できるExcelの事務台帳は、こちらです（売上は請求書の発行日で集計するので、年をまたぐ分は手で足し引きします）。
+請求・入金・経費を1年分まとめて、決算書の科目順に集計できるExcelの事務台帳は、こちらです（納品日を入れると、年をまたぐ請求も納品した年の売上に集計します）。
 https://note.com/jitanlab/n/n05c2240107b8
 ```
 
