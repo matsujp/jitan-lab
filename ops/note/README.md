@@ -15,8 +15,8 @@
 | 種類 | 名前 | 価格 | 中身（添付ファイル） | 画像 |
 |---|---|---|---|---|
 | 有料記事 | ひとり社長の仕事が速くなるプロンプト50 | 980円 | PDF第2版（Drive 1YUTujQ00DkyOa526TVKyYF_QCEfLSB-t）＋テキスト版第2版（Drive 1R9ie3OSDf5WzwO9uAOCv0KfN8czFX2FV）を zip で | img/article-prompts50.png |
-| 有料記事 | ひとり事業の事務台帳（Excel・スプレッドシート） | 1,480円 | 完全版 v1.2（Drive 1reJIG414QzloZuOl7WpWWMfcqPqERY8r）を zip で（添付用 jimu-daicho.zip：Drive 1E_Q0LeXyCIrbNxVz9eQhDl-Z_C1-6p_v） | img/article-daicho.png |
-| 有料記事 | 個人教室の月謝・生徒台帳（Excel・スプレッドシート） | 1,980円 | 完全版 v1.1（添付用 gessha-daicho.zip：Drive「note販売」1hGpgltol13UbZf1RgBEgZjZbT3Vibc34）。2026-12-15 公開：https://note.com/jitanlab/n/n956543546e8d | img/article-gessha.png |
+| 有料記事 | ひとり事業の事務台帳（Excel・スプレッドシート） | 1,480円 | 完全版 v1.3（2027-01-01 に差し替え。元の zip：Drive 1MgONdbiTBHvWZKK_3HvS-IOiSbLmxoX2） | img/article-daicho.png |
+| 有料記事 | 個人教室の月謝・生徒台帳（Excel・スプレッドシート） | 1,980円 | 完全版 v1.2（2027-01-01 に差し替え。元の zip：Drive 1iaHyFOQX8yGG4EGOcxTn9hd6c8acvR4p）。2026-12-15 公開：https://note.com/jitanlab/n/n956543546e8d | img/article-gessha.png |
 | 有料マガジン | ひとり事業の時短セット | 1,980円（単品合計2,460円） | 上の2記事を収録 | img/magazine-set.png |
 | メンバーシップ | 時短ラボ メンバーシップ | 月額500円 | 毎週：プロンプト5本＋文例、テンプレートの更新版 | img/membership.png |
 
