@@ -453,7 +453,8 @@
   "link": "https://matsujp.github.io/jimu-toolbox/tools/business-days/?mode=count&start=2027-01-01&end=2027-12-31",
   "title": "営業日計算ツール（◯営業日後・営業日数・2027年の祝日と月別営業日数つき）",
   "desc": "営業日計算の無料ツール。2027年の祝日一覧と月ごとの営業日数、年末年始（仕事納め・仕事始め）の確認にも。開始日から◯営業日後・◯営業日前の日付と、2つの日付の間の営業日数を計算。土曜・日曜・祝日・振替休日・年末年始（12/29〜1/3）を除外し、独自の休業日も追加できます。",
-  "posted_uri": null
+  "posted_uri": "at://did:plc:witdi536vfue7owcojxdpalo/app.bsky.feed.post/3n63bi2oy362o",
+  "posted_at": "2027-01-02T07:42:49+09:00"
  },
  {
   "date": "2027-01-03",
